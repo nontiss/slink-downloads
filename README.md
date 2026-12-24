@@ -10,6 +10,7 @@ This repository holds the finished download files for Slink. It contains no orig
 - All downloads and other platforms: [Releases](https://github.com/nontiss/slink-downloads/releases) (tag v1.3.0) — Android, iPhone/iPad, Windows, macOS, Linux and the browser version.
 
 Website: https://slinkapp.web.app/
+Wiki: https://slink.fandom.com/
 
 Version page: https://slinkapp.web.app/v130/
 
