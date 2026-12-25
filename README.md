@@ -7,7 +7,7 @@ This repository holds the finished download files for Slink. It contains no orig
 ## Download
 
 - Android APK 1.4.0: [Slink-1.4.0.apk](https://github.com/nontiss/slink-downloads/releases/download/v1.4.0/Slink-1.4.0.apk)
-- Previous releases, including 1.3.0, remain available in the [Releases](https://github.com/nontiss/slink-downloads/releases) tab. — Android 5.0 and above (API 21+), arm64-v8a, armeabi-v7a and x86_64. Package: `com.slink.game`.
+- Previous releases, including 1.3.0, remain available in the [Releases](https://github.com/nontiss/slink-downloads/releases) tab. Android 5.0 and above (API 21+), arm64-v8a, armeabi-v7a and x86_64. Package: `com.slink.game`.
 - All downloads and other platforms: [Releases](https://github.com/nontiss/slink-downloads/releases) (tag v1.4.0) — Android, iPhone/iPad, Windows, macOS, Linux and the browser version.
 
 Website: https://slinkapp.web.app/
