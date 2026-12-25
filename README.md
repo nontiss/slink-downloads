@@ -12,7 +12,7 @@ This repository holds the finished download files for Slink. It contains no orig
 Website: https://slinkapp.web.app/
 Wiki: https://slink.fandom.com/
 
-Version page: https://slinkapp.web.app/v130/
+Release notes: https://slinkapp.web.app/changelog.html
 
 ## What's in the game
 
@@ -22,7 +22,7 @@ Version page: https://slinkapp.web.app/v130/
 - 8 languages included
 - Play offline against bots, or try the experimental online servers
 
-Version 1.3.0 is free to download, with no ads and no in-app purchases in this version.
+Version 1.4.0 is free to download, with no ads and no in-app purchases in this version.
 
 ## Updates
 
